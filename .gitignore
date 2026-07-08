@@ -1,0 +1,56 @@
+# ─── Java / Maven ───────────────────────────────────────────────
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+.mvn/repository/
+hs_err_pid*
+
+# ─── Spring Boot ────────────────────────────────────────────────
+application-local.properties
+application-local.yml
+*.env
+
+# ─── IntelliJ IDEA ──────────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ─── Eclipse ────────────────────────────────────────────────────
+.classpath
+.project
+.settings/
+bin/
+
+# ─── VS Code ────────────────────────────────────────────────────
+.vscode/
+
+# ─── Node / Next.js ─────────────────────────────────────────────
+frontend-ui/node_modules/
+frontend-ui/.next/
+frontend-ui/.env.local
+frontend-ui/.env.production
+frontend-ui/out/
+frontend-ui/.turbo/
+frontend-ui/tsconfig.tsbuildinfo
+
+# ─── Docker ─────────────────────────────────────────────────────
+docker-data/
+
+# ─── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ─── Zip archives (not needed in repo) ──────────────────────────
+*.zip
+
+# ─── Secrets ────────────────────────────────────────────────────
+*.pem
+*.key
+secrets/
